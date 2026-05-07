@@ -1,12 +1,20 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+Love Tarot Cards 🔮✨
 
-# Run and deploy your AI Studio app
+An immersive, full-stack Tarot reading web application designed for Thai users. The project focuses on delivering a cinematic, premium UX/UI with a "Modern Mystic" theme (Midnight Purple, Neon Pink, Soft Gold).
 
-This contains everything you need to run your app locally.
+It features highly interactive 3D card shuffling/flipping animations, glassmorphism design principles, and a robust admin dashboard for analytics.
 
-View your app in AI Studio: https://ai.studio/apps/240b151f-21df-4e53-9c0f-3ccf79ac455e
+Tech Stack Highlights:
+
+Framework: Next.js 15 (App Router), React, TypeScript
+
+Styling & UI: Tailwind CSS, shadcn/ui, Lucide Icons
+
+Animations: Framer Motion (with 3D transform support)
+
+State Management: Zustand
+
+Database & ORM: PostgreSQL + Prisma
 
 ## Run Locally
 
